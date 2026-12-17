@@ -1,0 +1,28 @@
+
+Superstore Shipping Policy
+
+The company provides four shipping options:
+
+Standard Class:
+Delivery within 5 to 7 business days.
+
+Second Class:
+Delivery within 3 to 5 business days.
+
+First Class:
+Delivery within 1 to 3 business days.
+
+Same Day:
+Delivery on the same business day, subject
+to location and product availability.
+
+Orders above $100 qualify for free Standard
+Class shipping.
+
+Customers can track their orders using their
+unique order identification number.
+
+Shipping delays caused by inventory shortages
+must be communicated to customers.
+
+This is a synthetic demonstration policy.

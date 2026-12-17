@@ -1,0 +1,22 @@
+
+Company Overview - Superstore Demo
+
+Superstore is a fictional retail company operating
+across four regions: Central, East, South and West.
+
+The company sells products across three major
+categories: Furniture, Office Supplies and Technology.
+
+Its primary business objectives are revenue growth,
+profitability, customer satisfaction and operational
+efficiency.
+
+The company serves three customer segments:
+Consumer, Corporate and Home Office.
+
+Management monitors total revenue, profit margins,
+order volume, shipping efficiency and regional
+performance.
+
+This document is synthetic and intended for
+DataPilot AI demonstration purposes.

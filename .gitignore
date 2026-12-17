@@ -1,0 +1,55 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Qdrant vector storage
+qdrant_storage/
+
+# User-uploaded data and workspaces
+data/uploads/
+data/workspaces/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Generated reports
+outputs/*
+!outputs/phase6_evaluation.json
+
+# Backup and temporary files
+*.bak
+*.tmp
+app.py.phase*
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db

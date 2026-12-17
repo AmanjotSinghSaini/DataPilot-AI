@@ -1,0 +1,297 @@
+{
+  "run_at": "2026-12-17T14:04:05.423867+00:00",
+  "notes": "Small demo benchmark; source retrieval is not answer faithfulness. SQL comparison checks row values and column order.",
+  "rag": {
+    "dense": {
+      "source_hit_at_4": 1,
+      "source_mrr_at_4": 0.9333333333333333,
+      "mean_latency_s": 1.40094,
+      "cases": [
+        {
+          "question": "How many days do customers have to return products?",
+          "expected": "refund_policy.txt",
+          "sources": [
+            "refund_policy.txt",
+            "refund_policy.txt",
+            "shipping_policy.txt",
+            "shipping_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 13.8375
+        },
+        {
+          "question": "Who approves refunds over 500 dollars?",
+          "expected": "refund_policy.txt",
+          "sources": [
+            "refund_policy.txt",
+            "refund_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0169
+        },
+        {
+          "question": "How long does refund processing take?",
+          "expected": "refund_policy.txt",
+          "sources": [
+            "refund_policy.txt",
+            "refund_policy.txt",
+            "shipping_policy.txt",
+            "shipping_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0165
+        },
+        {
+          "question": "Which shipping option is free over $100?",
+          "expected": "shipping_policy.txt",
+          "sources": [
+            "shipping_policy.txt",
+            "shipping_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0165
+        },
+        {
+          "question": "What delivery timeline applies to First Class?",
+          "expected": "shipping_policy.txt",
+          "sources": [
+            "shipping_policy.txt",
+            "shipping_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.016
+        },
+        {
+          "question": "Which customer segments does the company serve?",
+          "expected": "company_overview.txt",
+          "sources": [
+            "business_strategy.txt",
+            "business_strategy.txt",
+            "company_overview.txt",
+            "company_overview.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_s": 0.0208
+        },
+        {
+          "question": "What are the company's main product categories?",
+          "expected": "company_overview.txt",
+          "sources": [
+            "company_overview.txt",
+            "company_overview.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0182
+        },
+        {
+          "question": "What should managers do about loss-making products?",
+          "expected": "business_strategy.txt",
+          "sources": [
+            "business_strategy.txt",
+            "business_strategy.txt",
+            "business_strategy.txt",
+            "business_strategy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0226
+        },
+        {
+          "question": "How should excessive discounting be managed?",
+          "expected": "business_strategy.txt",
+          "sources": [
+            "business_strategy.txt",
+            "business_strategy.txt",
+            "business_strategy.txt",
+            "business_strategy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0223
+        },
+        {
+          "question": "Which category is a strategic expansion area?",
+          "expected": "business_strategy.txt",
+          "sources": [
+            "business_strategy.txt",
+            "business_strategy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0221
+        }
+      ]
+    },
+    "hybrid": {
+      "source_hit_at_4": 1,
+      "source_mrr_at_4": 1.0,
+      "mean_latency_s": 0.019030000000000002,
+      "cases": [
+        {
+          "question": "How many days do customers have to return products?",
+          "expected": "refund_policy.txt",
+          "sources": [
+            "refund_policy.txt",
+            "shipping_policy.txt",
+            "business_strategy.txt",
+            "business_strategy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0188
+        },
+        {
+          "question": "Who approves refunds over 500 dollars?",
+          "expected": "refund_policy.txt",
+          "sources": [
+            "refund_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0182
+        },
+        {
+          "question": "How long does refund processing take?",
+          "expected": "refund_policy.txt",
+          "sources": [
+            "refund_policy.txt",
+            "shipping_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0174
+        },
+        {
+          "question": "Which shipping option is free over $100?",
+          "expected": "shipping_policy.txt",
+          "sources": [
+            "shipping_policy.txt",
+            "company_overview.txt",
+            "refund_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0202
+        },
+        {
+          "question": "What delivery timeline applies to First Class?",
+          "expected": "shipping_policy.txt",
+          "sources": [
+            "shipping_policy.txt",
+            "business_strategy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.019
+        },
+        {
+          "question": "Which customer segments does the company serve?",
+          "expected": "company_overview.txt",
+          "sources": [
+            "company_overview.txt",
+            "business_strategy.txt",
+            "shipping_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0178
+        },
+        {
+          "question": "What are the company's main product categories?",
+          "expected": "company_overview.txt",
+          "sources": [
+            "company_overview.txt",
+            "shipping_policy.txt",
+            "refund_policy.txt",
+            "business_strategy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0211
+        },
+        {
+          "question": "What should managers do about loss-making products?",
+          "expected": "business_strategy.txt",
+          "sources": [
+            "business_strategy.txt",
+            "business_strategy.txt",
+            "company_overview.txt",
+            "refund_policy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0221
+        },
+        {
+          "question": "How should excessive discounting be managed?",
+          "expected": "business_strategy.txt",
+          "sources": [
+            "business_strategy.txt",
+            "business_strategy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0182
+        },
+        {
+          "question": "Which category is a strategic expansion area?",
+          "expected": "business_strategy.txt",
+          "sources": [
+            "business_strategy.txt"
+          ],
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "latency_s": 0.0175
+        }
+      ]
+    }
+  },
+  "sql": {
+    "execution_accuracy": 1,
+    "mean_latency_s": 1.52956,
+    "cases": [
+      {
+        "question": "How many order line records are in the database?",
+        "expected_sql": "SELECT COUNT(*) FROM orders",
+        "generated_sql": "SELECT COUNT(*) AS total_order_lines FROM orders;",
+        "execution_match": true,
+        "latency_s": 1.8985
+      },
+      {
+        "question": "What is total sales revenue?",
+        "expected_sql": "SELECT SUM(sales) FROM orders",
+        "generated_sql": "SELECT SUM(\"sales\") AS total_sales FROM \"orders\";",
+        "execution_match": true,
+        "latency_s": 1.4269
+      },
+      {
+        "question": "What is total profit?",
+        "expected_sql": "SELECT SUM(profit) FROM orders",
+        "generated_sql": "SELECT SUM(\"profit\") AS total_profit FROM \"orders\";",
+        "execution_match": true,
+        "latency_s": 1.3323
+      },
+      {
+        "question": "What is total sales by region?",
+        "expected_sql": "SELECT region,SUM(sales) FROM orders GROUP BY region",
+        "generated_sql": "SELECT \"region\", SUM(\"sales\") AS \"total_sales\" FROM \"orders\" GROUP BY \"region\" ORDER BY \"total_sales\" DESC LIMIT 200;",
+        "execution_match": true,
+        "latency_s": 1.5957
+      },
+      {
+        "question": "Which category has the highest total profit? Return category and total profit.",
+        "expected_sql": "SELECT category,SUM(profit) FROM orders GROUP BY category ORDER BY SUM(profit) DESC LIMIT 1",
+        "generated_sql": "SELECT \"category\" AS category, SUM(\"profit\") AS total_profit\nFROM \"orders\"\nGROUP BY \"category\"\nORDER BY total_profit DESC\nLIMIT 1;",
+        "execution_match": true,
+        "latency_s": 1.3944
+      }
+    ]
+  }
+}
